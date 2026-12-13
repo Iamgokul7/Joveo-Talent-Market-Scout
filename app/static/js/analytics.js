@@ -108,9 +108,17 @@
 
   async function init() {
     const select = $("sessionSelect");
+    const toolbar = $("sessionToolbar");
     try {
       const chosen = await App.populateSessionSelect(select, App.queryThread() || App.getLastThread());
-      if (!chosen) { $("emptyState").hidden = false; select.disabled = true; return; }
+      if (!chosen) {
+        if (toolbar) toolbar.hidden = true;
+        $("emptyState").hidden = false;
+        select.disabled = true;
+        return;
+      }
+      if (toolbar) toolbar.hidden = false;
+      select.disabled = false;
       select.addEventListener("change", () => show(select.value));
       show(chosen);
     } catch (err) {

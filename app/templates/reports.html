@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 {% block content %}
-<div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
-  <div class="d-flex align-items-center gap-3">
-    <label for="sessionSelect" class="form-label mb-0">Research session</label>
-    <select id="sessionSelect" class="form-select w-auto"></select>
+<div class="session-toolbar mb-4" id="sessionToolbar" hidden>
+  <div class="session-toolbar-group">
+    <label for="sessionSelect" class="form-label mb-0 text-nowrap">Research session</label>
+    <select id="sessionSelect" class="form-select session-select"></select>
   </div>
-  <div class="d-flex gap-2" id="downloadButtons" hidden>
+  <div class="d-flex flex-wrap gap-2" id="downloadButtons" hidden>
     <a class="btn btn-outline-secondary" id="dlJson" href="#">Download JSON</a>
     <a class="btn btn-outline-secondary" id="dlMarkdown" href="#">Download Markdown</a>
   </div>

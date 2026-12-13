@@ -1,8 +1,10 @@
 {% extends "base.html" %}
 {% block content %}
-<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
-  <label for="sessionSelect" class="form-label mb-0">Research session</label>
-  <select id="sessionSelect" class="form-select w-auto"></select>
+<div class="session-toolbar mb-4" id="sessionToolbar" hidden>
+  <div class="session-toolbar-group">
+    <label for="sessionSelect" class="form-label mb-0 text-nowrap">Research session</label>
+    <select id="sessionSelect" class="form-select session-select"></select>
+  </div>
 </div>
 <div id="pageAlert"></div>
 <div id="emptyState" class="card" hidden>
