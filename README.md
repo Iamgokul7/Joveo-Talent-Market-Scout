@@ -34,18 +34,31 @@ Researching job boards by hand takes hours per role and rarely ties recommendati
 
 ## Screenshots
 
-Genuine browser screenshots can be placed under [`docs/screenshots/`](docs/screenshots/README.md) after launching the dashboard locally (`http://127.0.0.1:8000`):
+All screenshots below are genuine captures from the live application ([`docs/screenshots/`](docs/screenshots/README.md)), demonstrating per-user isolation across the `demo` and `recruiter` assessment accounts.
 
-| View | Placeholder Path | Description |
-| :--- | :--- | :--- |
-| Overview Dashboard | `docs/screenshots/01_overview_dashboard.png` | Latest market KPIs and session history for the current server run |
-| New Research Form | `docs/screenshots/02_new_research_form.png` | Validated hiring request intake form and search preferences |
-| Research Progress | `docs/screenshots/03_research_progress.png` | Live LangGraph node-by-node execution progress checklist |
-| HITL Clarification | `docs/screenshots/04_hitl_clarification.png` | Yellow clarification card rendered during `interrupt()` on *"Engineer, Texas"* |
-| Analytics Dashboard | `docs/screenshots/05_analytics_dashboard.png` | Chart.js visualizations for top employers, recency, salary percentiles, and skills |
-| Market Report | `docs/screenshots/06_market_report.png` | Evidence-tagged brief with `[VERIFIED]` vs. `[AI-GENERATED]` badges and confidence levels |
-| JSON & Markdown Downloads | `docs/screenshots/07_report_downloads.png` | Functional JSON and Markdown download actions on `/reports` |
-| Settings Page | `docs/screenshots/08_settings_page.png` | Non-secret configuration diagnostics (API keys shown strictly as boolean badges) |
+### Demo User (`Data Analyst — Bangalore, India`)
+| View | Screenshot |
+| :--- | :--- |
+| Overview Dashboard | ![Demo User Overview](docs/screenshots/demo_user/demo_user_overview.png) |
+| New Market Research | ![Demo User Research](docs/screenshots/demo_user/demo_user_research.png) |
+| Market Analytics | ![Demo User Analytics](docs/screenshots/demo_user/demo_user_analytics.png) |
+| Reports & Downloads | ![Demo User Reports](docs/screenshots/demo_user/demo_user_reports.png) |
+| Settings & Memory | ![Demo User Settings](docs/screenshots/demo_user/demo_user_settings.png) |
+
+### Recruiter User (`Python Developer — London, UK`)
+| View | Screenshot |
+| :--- | :--- |
+| Overview Dashboard | ![Recruiter User Overview](docs/screenshots/recruiter_user/recruiter_user_overview.png) |
+| New Market Research | ![Recruiter User Research](docs/screenshots/recruiter_user/recruiter_user_research.png) |
+| Market Analytics | ![Recruiter User Analytics](docs/screenshots/recruiter_user/recruiter_user_analytics.png) |
+| Reports & Downloads | ![Recruiter User Reports](docs/screenshots/recruiter_user/recruiter_user_reports.png) |
+| Settings & Memory | ![Recruiter User Settings](docs/screenshots/recruiter_user/recruiter_user_settings.png) |
+
+## Live Deployment & Technical Write-Up
+- **Live Application**: [https://joveo-talent-market-scout-icog.onrender.com](https://joveo-talent-market-scout-icog.onrender.com) *(Render free-tier Web Service may spin down after inactivity; free PostgreSQL has storage/retention limits)*
+- **GitHub Repository**: [https://github.com/Iamgokul7/Joveo-Talent-Market-Scout](https://github.com/Iamgokul7/Joveo-Talent-Market-Scout)
+- **One-Page Technical Write-Up**: [PDF](docs/technical_writeup.pdf) · [Markdown](docs/technical_writeup.md)
+- **Assessment-Only Demo Credentials**: `demo` / `joveo-demo-2026` and `recruiter` / `joveo-recruiter-2026` *(for assessment demonstration only; override via `DEMO_USERS_JSON` in production)*
 
 ---
 

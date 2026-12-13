@@ -17,8 +17,9 @@ pycache/
 .coverage
 htmlcov/
 
-# Confidential assessment document (NEVER commit)
+# Confidential assessment document & private notes (NEVER commit)
 Joveo_Talent_Agent_Assessment.pdf
+Joveo Private Notes/
 
 # OS / IDE metadata
 .DS_Store
