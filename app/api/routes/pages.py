@@ -4,6 +4,7 @@ from fastapi import APIRouter, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
 
 from app.api.auth import SESSION_COOKIE_NAME, verify_session_token
+from app.config import get_settings
 
 router = APIRouter(include_in_schema=False)
 
@@ -33,6 +34,7 @@ def _make_page(template: str, active: str, title: str):
                 "page_title": title,
                 "current_user": user_id,
                 "auth_enabled": getattr(request.app.state, "auth_enabled", True),
+                "postgres_enabled": bool(get_settings().database_url),
             },
         )
 

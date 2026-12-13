@@ -21,7 +21,13 @@
         <li><a class="nav-link {{ 'active' if active == 'reports' }}" href="/reports">Reports</a></li>
         <li><a class="nav-link {{ 'active' if active == 'settings' }}" href="/settings">Settings</a></li>
       </ul>
-      <div class="sidebar-footer">Sessions are kept in server memory and reset when the server restarts.</div>
+      <div class="sidebar-footer">
+        {% if postgres_enabled %}
+        Your research sessions and saved preferences are securely stored in PostgreSQL.
+        {% else %}
+        Sessions are kept in server memory and reset when the server restarts.
+        {% endif %}
+      </div>
     </nav>
 
     <div class="main-area">
