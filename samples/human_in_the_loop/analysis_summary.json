@@ -1,0 +1,358 @@
+{
+  "demand": {
+    "total_postings": 18,
+    "unique_employers": 13,
+    "unknown_employer_postings": 0,
+    "top_employers": [
+      {
+        "company": "Charles Schwab",
+        "postings_count": 2,
+        "share_percentage": 11.1,
+        "job_ids": [
+          "5991299887",
+          "5989786559"
+        ]
+      },
+      {
+        "company": "Coinbase",
+        "postings_count": 2,
+        "share_percentage": 11.1,
+        "job_ids": [
+          "5971847751",
+          "5999906419"
+        ]
+      },
+      {
+        "company": "Trend Micro",
+        "postings_count": 2,
+        "share_percentage": 11.1,
+        "job_ids": [
+          "5980497397",
+          "5980421498"
+        ]
+      },
+      {
+        "company": "Fathom Management LLC",
+        "postings_count": 2,
+        "share_percentage": 11.1,
+        "job_ids": [
+          "6000450672",
+          "5991794359"
+        ]
+      },
+      {
+        "company": "Oracle",
+        "postings_count": 2,
+        "share_percentage": 11.1,
+        "job_ids": [
+          "5967006976",
+          "5991332221"
+        ]
+      },
+      {
+        "company": "Self Financial",
+        "postings_count": 1,
+        "share_percentage": 5.6,
+        "job_ids": [
+          "5997015107"
+        ]
+      },
+      {
+        "company": "Base Power Company",
+        "postings_count": 1,
+        "share_percentage": 5.6,
+        "job_ids": [
+          "5978026926"
+        ]
+      },
+      {
+        "company": "PayPal",
+        "postings_count": 1,
+        "share_percentage": 5.6,
+        "job_ids": [
+          "5981041105"
+        ]
+      },
+      {
+        "company": "Visa",
+        "postings_count": 1,
+        "share_percentage": 5.6,
+        "job_ids": [
+          "5999247465"
+        ]
+      },
+      {
+        "company": "Cisco",
+        "postings_count": 1,
+        "share_percentage": 5.6,
+        "job_ids": [
+          "5999906028"
+        ]
+      }
+    ],
+    "employer_concentration": {
+      "single_posting_employers": 8,
+      "multi_posting_employers": 5,
+      "top_5_employer_share_percentage": 55.6
+    },
+    "recency": {
+      "last_7_days": 8,
+      "last_14_days": 10,
+      "last_30_days": 18,
+      "older_than_30_days": 0,
+      "unknown_date": 0,
+      "newest_posting_date": "2026-12-11",
+      "oldest_posting_date": "2026-11-15"
+    },
+    "employment_type_distribution": [
+      {
+        "employment_type": "Unspecified",
+        "postings_count": 10,
+        "share_percentage": 55.6
+      },
+      {
+        "employment_type": "full_time",
+        "postings_count": 7,
+        "share_percentage": 38.9
+      },
+      {
+        "employment_type": "full_time, permanent",
+        "postings_count": 1,
+        "share_percentage": 5.6
+      }
+    ],
+    "location_distribution": [
+      {
+        "location": "Austin, Travis County",
+        "postings_count": 8,
+        "share_percentage": 44.4
+      },
+      {
+        "location": "Tarrytown, Travis County",
+        "postings_count": 6,
+        "share_percentage": 33.3
+      },
+      {
+        "location": "Bee Cave, Travis County",
+        "postings_count": 2,
+        "share_percentage": 11.1
+      },
+      {
+        "location": "Travis Heights, Travis County",
+        "postings_count": 2,
+        "share_percentage": 11.1
+      }
+    ]
+  },
+  "salary": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_postings_count": 6,
+    "total_postings_count": 18,
+    "disclosure_percentage": 33.3,
+    "min_salary": 110000.0,
+    "p25_salary": 128125.0,
+    "median_salary": 170425.0,
+    "p75_salary": 178337.5,
+    "max_salary": 225100.0,
+    "middle_50_range": "USD 128,125 - USD 178,338 per year",
+    "normalization_notes": [],
+    "limitations": []
+  },
+  "skills": {
+    "total_postings_analysed": 18,
+    "batch_size": 40,
+    "batches_processed": 1,
+    "failed_batches_count": 0,
+    "batch_errors": [],
+    "top_technical_skills": [
+      {
+        "skill": "Java",
+        "category": "technical",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Entity Framework",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "ASP.NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "C#",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Development",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Server",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "JVM",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Angular",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Node.js",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      }
+    ],
+    "top_professional_skills": [
+      {
+        "skill": "Collaboration & Teamwork",
+        "category": "professional",
+        "postings_count": 4,
+        "percentage_of_postings": 22.2
+      },
+      {
+        "skill": "Problem Solving",
+        "category": "professional",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      }
+    ],
+    "all_skills": [
+      {
+        "skill": "Collaboration & Teamwork",
+        "category": "professional",
+        "postings_count": 4,
+        "percentage_of_postings": 22.2
+      },
+      {
+        "skill": "Java",
+        "category": "technical",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      },
+      {
+        "skill": "Problem Solving",
+        "category": "professional",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      },
+      {
+        "skill": "ASP.NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Angular",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "C#",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Entity Framework",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "JVM",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Node.js",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Development",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Server",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      }
+    ],
+    "total_unique_skills_detected": 15,
+    "technical_skill_mentions": 15,
+    "professional_skill_mentions": 7
+  }
+}

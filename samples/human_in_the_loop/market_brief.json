@@ -1,0 +1,197 @@
+{
+  "market_summary": "The talent market for Engineering roles in Texas features 18 total postings across 13 unique employers over the last 30 days. Salary transparency is moderate at 33.3%, with a median annual salary of USD 170,425 and a middle 50% range of USD 128,125 to USD 178,338.",
+  "market_insights": [
+    {
+      "finding": "Employer demand is moderately fragmented with Charles Schwab, Coinbase, Trend Micro, Fathom Management LLC, and Oracle each contributing 2 postings.",
+      "supporting_evidence": "Top 5 employers each account for 2 postings, representing 11.1% each and a combined 55.6% share among 18 total postings across 13 unique employers.",
+      "postings_count": 18,
+      "confidence_level": "Medium",
+      "confidence_explanation": "Total postings analysed is 18, which is under 20, but the complete dataset supports the employer concentration finding."
+    },
+    {
+      "finding": "Java is the most frequently requested technical skill, appearing in 16.7% of postings.",
+      "supporting_evidence": "Java appears in 3 out of 18 postings (16.7%), followed by other technical skills such as Python, NET, and C# at 5.6% each.",
+      "postings_count": 18,
+      "confidence_level": "Medium",
+      "confidence_explanation": "Based on all 18 analysed postings, though absolute mention counts per skill remain relatively small."
+    },
+    {
+      "finding": "Salary disclosure is available in one-third of the analyzed active job listings.",
+      "supporting_evidence": "6 out of 18 postings disclosed compensation, yielding a 33.3% disclosure rate with a median of USD 170,425 and max of USD 225,100.",
+      "postings_count": 6,
+      "confidence_level": "Low",
+      "confidence_explanation": "Only 6 postings disclosed salary data, which falls below the 10-posting threshold for high confidence."
+    }
+  ],
+  "compensation_insights": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_postings_count": 6,
+    "total_postings_count": 18,
+    "disclosure_percentage": 33.3,
+    "min_salary": 110000.0,
+    "p25_salary": 128125.0,
+    "median_salary": 170425.0,
+    "p75_salary": 178337.5,
+    "max_salary": 225100.0,
+    "middle_50_range": "USD 128,125 - USD 178,338 per year",
+    "normalization_notes": []
+  },
+  "skills_insights": {
+    "top_technical_skills": [
+      {
+        "skill": "Java",
+        "category": "technical",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "Entity Framework",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "ASP.NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "C#",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Development",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "SQL Server",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      },
+      {
+        "skill": "NET Core",
+        "category": "technical",
+        "postings_count": 1,
+        "percentage_of_postings": 5.6
+      }
+    ],
+    "top_professional_skills": [
+      {
+        "skill": "Collaboration & Teamwork",
+        "category": "professional",
+        "postings_count": 4,
+        "percentage_of_postings": 22.2
+      },
+      {
+        "skill": "Problem Solving",
+        "category": "professional",
+        "postings_count": 3,
+        "percentage_of_postings": 16.7
+      }
+    ],
+    "total_unique_skills_detected": 15,
+    "technical_skill_mentions": 15,
+    "professional_skill_mentions": 7,
+    "batches_processed": 1,
+    "failed_batches_count": 0
+  },
+  "recommendations": {
+    "recommended_job_title": "Backend Software Engineer",
+    "suggested_salary_band": "USD 128,125 - USD 178,338 per year",
+    "priority_skills": [
+      "Java",
+      "Python",
+      "Collaboration & Teamwork",
+      "Problem Solving"
+    ],
+    "hiring_recommendations": [
+      "Highlight Java and backend frameworks prominently in the job description.",
+      "Position total compensation competitively around the USD 170,425 median market benchmark."
+    ],
+    "data_vs_recommendation_note": "Directly observed figures reflect the 18 analyzed postings and 6 salary disclosures, while strategic recommendations suggest positioning pay around the observed median of USD 170,425 and emphasizing top technical requirements like Java."
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_explanation": "With 18 postings across 13 unique employers and a moderate salary disclosure rate of 33.3%, employers compete across a moderately concentrated talent pool in Austin.",
+  "run_notes": {
+    "original_request": {
+      "role": "Engineer",
+      "location": "Texas",
+      "currency": "USD",
+      "target_postings_count": 25,
+      "max_days_old": 30
+    },
+    "clarifying_questions_asked": [
+      "What specific engineering discipline are you hiring for (e.g., Software, Civil, Mechanical, Electrical)?",
+      "Do you have a specific city or metro area in Texas in mind, or are you looking for remote candidates across the state?"
+    ],
+    "clarification_answers_provided": {
+      "What specific engineering discipline are you hiring for (e.g., Software, Civil, Mechanical, Electrical)?": "Backend Software Engineer (Python, REST APIs, cloud services)",
+      "Do you have a specific city or metro area in Texas in mind, or are you looking for remote candidates across the state?": "Austin, Texas (hybrid or remote within Austin metro)"
+    },
+    "search_plan": {
+      "primary_title": "Backend Software Engineer",
+      "alternative_titles": [
+        "Python Developer",
+        "Software Engineer",
+        "API Developer"
+      ],
+      "target_location": "Austin, Texas",
+      "country_code": "us",
+      "experience_level": null,
+      "employment_type": null,
+      "max_days_old": 30,
+      "target_postings_count": 25,
+      "broadening_notes": null
+    },
+    "search_queries_executed": [
+      {
+        "attempt": 1,
+        "what": "Backend Software Engineer",
+        "where": "Austin, Texas",
+        "country": "us",
+        "max_days_old": 30,
+        "results_per_page": 50,
+        "page": 1,
+        "returned_count": 18,
+        "total_available_estimate": 18,
+        "status": "ok"
+      }
+    ],
+    "postings_collected": 18,
+    "unique_postings": 18,
+    "postings_analysed": 18,
+    "unique_employers": 13,
+    "search_attempts": 1,
+    "retries_used": 0,
+    "assumptions": [
+      "User-specified search preferences applied to the search plan: target_postings_count=25, max_days_old=30."
+    ],
+    "data_limitations": [],
+    "collection_warnings": []
+  }
+}

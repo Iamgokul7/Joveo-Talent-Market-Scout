@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+  <label for="sessionSelect" class="form-label mb-0">Research session</label>
+  <select id="sessionSelect" class="form-select w-auto"></select>
+</div>
+<div id="pageAlert"></div>
+<div id="emptyState" class="card" hidden>
+  <div class="card-body empty-state">
+    <h3 class="h5">No completed research yet</h3>
+    <p class="text-muted">Analytics appear here after a research session completes.</p>
+    <a class="btn btn-primary" href="/research">Start New Market Research</a>
+  </div>
+</div>
+
+<div id="analyticsBody" hidden>
+  <h2 class="section-title">Job demand</h2>
+  <div class="row g-3 mb-3" id="demandStats"></div>
+  <div class="row g-3 mb-4">
+    <div class="col-lg-6"><div class="card"><div class="card-header">Top hiring companies</div><div class="card-body"><canvas id="chartEmployers" height="220"></canvas><div class="small text-muted mt-2" id="employersNote"></div></div></div></div>
+    <div class="col-lg-6"><div class="card"><div class="card-header">Posting recency</div><div class="card-body"><canvas id="chartRecency" height="220"></canvas></div></div></div>
+    <div class="col-lg-6"><div class="card"><div class="card-header">Employment type</div><div class="card-body"><canvas id="chartEmployment" height="220"></canvas></div></div></div>
+    <div class="col-lg-6"><div class="card"><div class="card-header">Geographic distribution</div><div class="card-body"><canvas id="chartLocation" height="220"></canvas></div></div></div>
+  </div>
+
+  <h2 class="section-title">Salary analysis</h2>
+  <div class="card mb-4">
+    <div class="card-body">
+      <div id="salaryBody"></div>
+      <div id="salaryChartWrap" class="mt-3" hidden>
+        <canvas id="chartSalary" height="160"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-title">Skills analysis</h2>
+  <div class="row g-3 mb-4">
+    <div class="col-lg-6"><div class="card"><div class="card-header">Technical skills</div><div class="card-body"><canvas id="chartTech" height="260"></canvas><div class="small text-muted mt-2" id="techEmpty"></div></div></div></div>
+    <div class="col-lg-6"><div class="card"><div class="card-header">Professional skills</div><div class="card-body"><canvas id="chartProf" height="260"></canvas><div class="small text-muted mt-2" id="profEmpty"></div></div></div></div>
+  </div>
+  <p class="small text-muted" id="skillsNote"></p>
+</div>
+{% endblock %}
+{% block vendor_scripts %}<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>{% endblock %}
+{% block page_scripts %}<script src="{{ url_for('static', path='js/analytics.js') }}"></script>{% endblock %}

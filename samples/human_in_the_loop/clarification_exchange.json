@@ -1,0 +1,39 @@
+{
+  "thread_id": "22d2e7a5-71f5-491b-9c6c-c26bb4a1a9f3",
+  "resumed_on_same_thread_id": true,
+  "paused_at_node": "clarify_request",
+  "initial_request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "currency": "USD",
+    "target_postings_count": 25,
+    "max_days_old": 30
+  },
+  "ambiguity_reasons": [
+    "The job role 'Engineer' is overly broad and does not specify a discipline (e.g., Software, Civil, Mechanical, etc.).",
+    "The location 'Texas' is an entire large state rather than a specific city, metro area, or remote designation."
+  ],
+  "clarifying_questions_asked": [
+    "What specific engineering discipline are you hiring for (e.g., Software, Civil, Mechanical, Electrical)?",
+    "Do you have a specific city or metro area in Texas in mind, or are you looking for remote candidates across the state?"
+  ],
+  "human_answers_submitted": {
+    "What specific engineering discipline are you hiring for (e.g., Software, Civil, Mechanical, Electrical)?": "Backend Software Engineer (Python, REST APIs, cloud services)",
+    "Do you have a specific city or metro area in Texas in mind, or are you looking for remote candidates across the state?": "Austin, Texas (hybrid or remote within Austin metro)"
+  },
+  "resulting_search_plan": {
+    "primary_title": "Backend Software Engineer",
+    "alternative_titles": [
+      "Python Developer",
+      "Software Engineer",
+      "API Developer"
+    ],
+    "target_location": "Austin, Texas",
+    "country_code": "us",
+    "experience_level": null,
+    "employment_type": null,
+    "max_days_old": 30,
+    "target_postings_count": 25,
+    "broadening_notes": null
+  }
+}

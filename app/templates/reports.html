@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+  <div class="d-flex align-items-center gap-3">
+    <label for="sessionSelect" class="form-label mb-0">Research session</label>
+    <select id="sessionSelect" class="form-select w-auto"></select>
+  </div>
+  <div class="d-flex gap-2" id="downloadButtons" hidden>
+    <a class="btn btn-outline-primary" id="dlJson" href="#">Download JSON</a>
+    <a class="btn btn-outline-primary" id="dlMarkdown" href="#">Download Markdown</a>
+  </div>
+</div>
+<div id="pageAlert"></div>
+<div id="emptyState" class="card" hidden>
+  <div class="card-body empty-state">
+    <h3 class="h5">No reports available</h3>
+    <p class="text-muted">A market brief is generated when a research session completes.</p>
+    <a class="btn btn-primary" href="/research">Start New Market Research</a>
+  </div>
+</div>
+<div id="briefBody"></div>
+{% endblock %}
+{% block page_scripts %}<script src="{{ url_for('static', path='js/reports.js') }}"></script>{% endblock %}

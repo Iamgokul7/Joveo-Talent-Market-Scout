@@ -1,0 +1,70 @@
+:root {
+  --navy: #0f1b2d;
+  --navy-soft: #1a2b45;
+  --accent: #3552d4;
+  --bg: #f4f6fa;
+  --border: #e2e7ef;
+  --text: #1c2536;
+}
+html, body { background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+.app-shell { display: flex; min-height: 100vh; }
+
+/* Sidebar */
+.sidebar { width: 250px; background: var(--navy); color: #c9d3e3; padding: 1.25rem 1rem; display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; flex-shrink: 0; }
+.brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: #fff; padding: 0 .5rem; }
+.brand-mark { width: 36px; height: 36px; border-radius: 8px; background: var(--accent); display: grid; place-items: center; font-weight: 700; }
+.brand-text { font-weight: 600; line-height: 1.1; }
+.brand-text small { display: block; font-weight: 400; font-size: .72rem; color: #8fa0bb; }
+.sidebar .nav-link { color: #b6c2d6; border-radius: 6px; padding: .55rem .75rem; font-size: .93rem; }
+.sidebar .nav-link:hover { background: var(--navy-soft); color: #fff; }
+.sidebar .nav-link.active { background: var(--navy-soft); color: #fff; box-shadow: inset 3px 0 0 var(--accent); }
+.sidebar-footer { margin-top: auto; font-size: .72rem; color: #7d8ca6; padding: .5rem; }
+
+/* Layout */
+.main-area { flex: 1; min-width: 0; }
+.topbar { display: flex; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid var(--border); padding: .9rem 1.75rem; }
+.page-title { font-size: 1.15rem; font-weight: 600; margin: 0; }
+.session-chip { font-size: .78rem; background: #eef1f8; border-radius: 999px; padding: .25rem .7rem; color: #44506a; }
+.content { padding: 1.75rem; max-width: 1280px; }
+.section-title { font-size: 1.05rem; font-weight: 600; margin: 1.5rem 0 .75rem; }
+
+/* Cards */
+.card { border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); background: #fff; }
+.card-header { background: #fff; border-bottom: 1px solid var(--border); font-weight: 600; font-size: .92rem; }
+.stat-card .card-body, .stat-card { padding: 1rem 1.1rem; }
+.stat-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: #6b778c; }
+.stat-value { font-size: 1.55rem; font-weight: 600; margin-top: .2rem; }
+.stat-small { font-size: .98rem; line-height: 1.4; }
+.empty-state { text-align: center; padding: 3rem 1.5rem; }
+.btn-primary { background: var(--accent); border-color: var(--accent); }
+.btn-primary:hover { background: #2a43b3; border-color: #2a43b3; }
+
+/* Progress list */
+.stage-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.stage-list li { display: flex; align-items: center; gap: .75rem; padding: .45rem 0; font-size: .93rem; color: #7b879c; }
+.stage-dot { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #cfd6e3; display: grid; place-items: center; font-size: .7rem; flex-shrink: 0; }
+.stage-list li.done { color: var(--text); }
+.stage-list li.done .stage-dot { background: #198754; border-color: #198754; color: #fff; }
+.stage-list li.active { color: var(--text); font-weight: 600; }
+.stage-list li.active .stage-dot { border-color: var(--accent); border-top-color: transparent; animation: spin 1s linear infinite; }
+.stage-list li.waiting { color: var(--text); font-weight: 600; }
+.stage-list li.waiting .stage-dot { border-color: #ffc107; background: #fff3cd; }
+.stage-list li.failed .stage-dot { border-color: #dc3545; background: #dc3545; color: #fff; }
+.stage-list li.skipped { opacity: .55; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Report */
+.verified-tag, .ai-tag { font-size: .68rem; font-weight: 600; padding: .15rem .5rem; border-radius: 4px; vertical-align: middle; margin-left: .5rem; }
+.verified-tag { background: #d1e7dd; color: #0f5132; }
+.ai-tag { background: #e7e8fb; color: #2b3a9f; }
+.insight { border-left: 3px solid var(--accent); padding: .6rem 1rem; background: #fafbfd; border-radius: 0 8px 8px 0; margin-bottom: .75rem; }
+.table-sm th { font-weight: 600; color: #55627a; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+canvas { max-width: 100%; }
+
+@media (max-width: 991px) {
+  .app-shell { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: static; }
+  .sidebar .nav { flex-direction: row !important; flex-wrap: wrap; margin-top: .75rem !important; }
+  .sidebar-footer { display: none; }
+  .content { padding: 1rem; }
+}

@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-4">
+  <div class="col-xl-5" id="formColumn">
+    <div class="card">
+      <div class="card-header">Research request</div>
+      <div class="card-body">
+        <form id="researchForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label" for="role">Target job title</label>
+            <input type="text" class="form-control" id="role" maxlength="120" required placeholder="e.g. Data Analyst">
+            <div class="form-text">Be specific — “Engineer” will trigger clarifying questions.</div>
+            <div class="invalid-feedback">Enter a job title (2–120 characters).</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="location">Target location</label>
+            <input type="text" class="form-control" id="location" maxlength="120" required placeholder="e.g. Bangalore">
+            <div class="invalid-feedback">Enter a city, state or country.</div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label class="form-label" for="country">Country</label>
+              <select class="form-select" id="country">
+                <option value="">Auto-detect from location</option>
+                <option value="us">United States</option><option value="in">India</option>
+                <option value="gb">United Kingdom</option><option value="ca">Canada</option>
+                <option value="au">Australia</option><option value="sg">Singapore</option>
+                <option value="de">Germany</option><option value="fr">France</option>
+                <option value="nl">Netherlands</option><option value="pl">Poland</option>
+                <option value="br">Brazil</option><option value="za">South Africa</option>
+                <option value="nz">New Zealand</option><option value="at">Austria</option>
+                <option value="ch">Switzerland</option><option value="it">Italy</option>
+                <option value="es">Spain</option>
+              </select>
+              <div class="form-text">Adzuna searches one country at a time.</div>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="currency">Report currency</label>
+              <select class="form-select" id="currency">
+                <option>USD</option><option>INR</option><option>GBP</option><option>EUR</option>
+                <option>CAD</option><option>AUD</option><option>SGD</option><option>NZD</option>
+                <option>PLN</option><option>BRL</option><option>ZAR</option>
+              </select>
+              <div class="form-text">Salaries are annualized into this currency.</div>
+            </div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label class="form-label" for="targetPostings">Target job postings</label>
+              <input type="number" class="form-control" id="targetPostings" min="5" max="250" value="50">
+              <div class="invalid-feedback">Choose a number from 5 to 250.</div>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="maxDaysOld">Maximum job age</label>
+              <select class="form-select" id="maxDaysOld">
+                <option value="7">7 days</option><option value="14">14 days</option>
+                <option value="30" selected>30 days</option><option value="60">60 days</option>
+                <option value="90">90 days</option>
+              </select>
+            </div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-4">
+              <label class="form-label" for="experience">Experience</label>
+              <select class="form-select" id="experience">
+                <option value="">Any</option><option>Entry-level</option><option>Mid-level</option>
+                <option>Senior</option><option>Lead</option>
+              </select>
+            </div>
+            <div class="col-sm-4">
+              <label class="form-label" for="employmentType">Employment</label>
+              <select class="form-select" id="employmentType">
+                <option value="">Any</option><option>Full-time</option><option>Part-time</option><option>Contract</option>
+              </select>
+            </div>
+            <div class="col-sm-4">
+              <label class="form-label" for="workArrangement">Work mode</label>
+              <select class="form-select" id="workArrangement">
+                <option value="">Any</option><option>On-site</option><option>Hybrid</option><option>Remote</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="notes">Additional requirements <span class="text-muted">(optional)</span></label>
+            <textarea class="form-control" id="notes" rows="2" maxlength="500" placeholder="e.g. fintech experience, Power BI"></textarea>
+          </div>
+          <div id="formAlert"></div>
+          <button type="submit" class="btn btn-primary w-100" id="submitBtn">
+            <span class="spinner-border spinner-border-sm me-2" id="submitSpinner" hidden></span>
+            <span id="submitLabel">Start research</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-7">
+    <div class="card" id="emptyPanel">
+      <div class="card-body empty-state">
+        <h3 class="h5">No research running</h3>
+        <p class="text-muted mb-0">Fill in the form and start. Live progress, any clarifying questions and the finished results appear here.</p>
+      </div>
+    </div>
+
+    <div id="progressPanel" hidden>
+      <div class="card mb-3">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span>Research progress</span>
+          <span class="badge text-bg-secondary" id="statusBadge">running</span>
+        </div>
+        <div class="card-body">
+          <ol class="stage-list" id="stageList"></ol>
+          <div class="small text-muted" id="progressMeta"></div>
+        </div>
+      </div>
+
+      <div class="card mb-3 border-warning" id="clarifyCard" hidden>
+        <div class="card-header bg-warning-subtle">The agent needs a little more information</div>
+        <div class="card-body">
+          <p class="text-muted small" id="clarifyReasons"></p>
+          <form id="clarifyForm" novalidate>
+            <div id="clarifyFields"></div>
+            <div id="clarifyAlert"></div>
+            <button type="submit" class="btn btn-warning" id="clarifyBtn">Submit answers &amp; continue</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="warningsBox"></div>
+      <div id="errorBox"></div>
+
+      <div class="card mb-3" id="resultCard" hidden>
+        <div class="card-header">Research complete</div>
+        <div class="card-body">
+          <div class="row g-3 mb-3" id="resultStats"></div>
+          <p class="mb-3" id="resultSummary"></p>
+          <div class="d-flex flex-wrap gap-2" id="resultActions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block page_scripts %}<script src="{{ url_for('static', path='js/research.js') }}"></script>{% endblock %}
