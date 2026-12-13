@@ -4,14 +4,14 @@
   const { api, esc, fmtNumber, fmtMoney, showAlert } = App;
   const $ = (id) => document.getElementById(id);
   const charts = {};
-  const PALETTE = ["#3552d4", "#5f7cf0", "#8fa5f5", "#0f1b2d", "#2f8f83", "#6c757d", "#d9a441", "#b05a7a"];
+  const PALETTE = ["#111111", "#333333", "#555555", "#777777", "#999999", "#bbbbbb", "#d4d4d4", "#262626"];
 
   function drawChart(id, type, labels, data, label, horizontal) {
     if (charts[id]) charts[id].destroy();
     const isBar = type === "bar";
     charts[id] = new Chart($(id), {
       type,
-      data: { labels, datasets: [{ label, data, backgroundColor: isBar ? "#3552d4" : PALETTE, borderWidth: 0 }] },
+      data: { labels, datasets: [{ label, data, backgroundColor: isBar ? "#111111" : PALETTE, borderWidth: 0 }] },
       options: {
         indexAxis: horizontal ? "y" : "x",
         plugins: { legend: { display: !isBar, position: "bottom" } },
